@@ -1,0 +1,3 @@
+# Pad naar het Excelbestand met brondata.
+# Relatieve paden worden gelezen vanaf deze projectmap.
+C:\Users\rombauva\Onderwijs Gent\Freinetmiddenschool Gent - Ondersteunend Team - Documenten\06 Data\DataTeam\Case 3 - analyse doorstroom\Evolutie_lln_campus.xlsx

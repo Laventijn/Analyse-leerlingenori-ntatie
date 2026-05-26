@@ -1,0 +1,27 @@
+# Virtuele omgeving
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data — NIET op GitHub zetten (privacy)
+*.xlsx
+*.xls
+*.csv
+data/
+
+# Gegenereerde output (optioneel: verwijder onderstaande regels
+# als je de output WEL wil bijhouden in Git)
+orientering_analyse.xlsx
+*.png
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# MacOS (voor de zekerheid)
+.DS_Store
